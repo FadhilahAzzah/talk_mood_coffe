@@ -1,0 +1,63 @@
+body {
+    background-image: url(pp.jpg);
+    font-family: sans-serif;
+    }
+
+    h1 {
+    background-color: rgb(223, 193, 242);
+    width: 1330px;
+    color: rgb(0, 0, 0);
+    padding: 16px;
+    margin-bottom: 16px;
+    }
+
+    .menu .dalgona {
+    position: absolute;
+    right: 200px;
+    top: 160px;
+    width: 475px;
+    margin-right: 5px;
+    padding: 0px 10px 10px 10px;
+    background: rgb(223, 193, 242);
+    }
+
+    .menu .coffelate {
+    width: 475px;
+    float: left;
+    padding: 0px 10px 10px 10px;
+    background: rgb(223, 193, 242);
+    }
+
+    .menu .black {
+        margin-top: 300px; 
+        padding: 0px 10px 10px 10px;
+        background: rgb(223, 193, 242);
+        width: 475px;
+        padding-top: 20px;
+    }
+
+    .menu .espreso {
+        position: absolute;
+        right: 200px;
+        top: 540px;
+        width: 475px;
+        margin-right: 5px;
+        padding: 0px 10px 10px 10px;
+        background: rgb(223, 193, 242);
+    }
+
+    .login {
+        background-color: rgb(197, 160, 232);
+        width: 400px;
+        border-radius: 10px;
+        background-position: center;
+    }
+    
+    .tombol_kirim {
+        font-family: sans-serif;
+        font-size: 15px;
+        background: #ffffff;
+        color: rgb(0, 0, 0);
+        border-radius: 10px;
+        padding: 5px 10px;
+    }
